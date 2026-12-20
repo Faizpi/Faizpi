@@ -11,8 +11,8 @@
 <br />
 
 <div align="center">
-  <a href="https://faizpi.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Website-111827?logo=vercel&logoColor=white&style=for-the-badge" height="32" alt="Website" />
+  <a href="https://faizpratama.my.id/" target="_blank">
+    <img src="https://img.shields.io/badge/Website-111827?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPHBhdGggZD0iTTIgMTJoMjAiLz48cGF0aCBkPSJNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4%3D" height="32" alt="Website" />
   </a>
   <a href="https://www.linkedin.com/in/faiz-pratama/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" height="32" alt="LinkedIn" />
